@@ -4,8 +4,8 @@ In deze applicatie heb ik geprobeerd een app te maken die controleert of er gesc
 
 Inhoud
 
-* Concept
-* Ethiek 
-* Logboek
+* [Concept](https://github.com/Dejorden94/Eindopdracht_speech-to-text/wiki/Concept)
+* [Ethiek](https://github.com/Dejorden94/Eindopdracht_speech-to-text/wiki/Ethiek) 
+* [Logboek](https://github.com/Dejorden94/Eindopdracht_speech-to-text/wiki/Loegboek)
 
 Door Dejorden Moerman
