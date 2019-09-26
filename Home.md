@@ -6,6 +6,6 @@ Inhoud
 
 * [Concept](https://github.com/Dejorden94/Eindopdracht_speech-to-text/wiki/Concept)
 * [Ethiek](https://github.com/Dejorden94/Eindopdracht_speech-to-text/wiki/Ethiek) 
-* [Logboek](https://github.com/Dejorden94/Eindopdracht_speech-to-text/wiki/Loegboek)
+* [Logboek](https://github.com/Dejorden94/Eindopdracht_speech-to-text/wiki/Logboek)
 
 Door Dejorden Moerman
