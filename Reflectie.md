@@ -9,6 +9,7 @@ Op een rijtje:
 Top
 -	Speech to tekst aan de praat gekregen
 -	Verschillende uitkomst op basis wat de input is.
+
 Tip
 -	App moet langer tekst bijhouden
 -	Pop up venster wanneer gebruiker scheld
