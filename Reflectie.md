@@ -7,10 +7,10 @@ Wat ik de volgende keer ook zou moeten uit vogelen is hoe je een pop venster tev
 Op een rijtje:
 
 Top
--	Speech to tekst aan de praat gekregen
+-	Speech to tekst aan de praat gekregen.
 -	Verschillende uitkomst op basis wat de input is.
 
 Tip
--	App moet langer tekst bijhouden
--	Pop up venster wanneer gebruiker scheld
+-	App moet langer praten bijhouden.
+-	Pop up venster wanneer gebruiker scheld.
 -	Sneller verdiepen in gebruikte programmeer taal.
